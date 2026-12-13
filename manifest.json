@@ -1,0 +1,19 @@
+{
+  "name": "Doctors Information Rangpur",
+  "short_name": "Doctors Rangpur",
+  "id": "/Doctors-information-Rangpur/",
+  "start_url": "/Doctors-information-Rangpur/",
+  "scope": "/Doctors-information-Rangpur/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0d9488",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3774/3774299.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
